@@ -7,6 +7,7 @@ Tot slot bevat het document meerdere CSS properties en zijn terug te lezen in he
 
 ## Visual hierarchy
 Het onderdeel visuele hiërarchie zette de vormgeving centraal hoe een interface esthetisch waargenomen kan worden. Het ontwerpen van een website kan doormiddel van vier toepassingen voorrang krijgen en zo beter opvallen. 
+
 Deze manieren zijn:
 * Grootte
 * Kleuren en contrast
