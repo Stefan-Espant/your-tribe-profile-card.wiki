@@ -6,3 +6,4 @@ Tot slot bevat het document meerdere CSS properties en zijn terug te lezen in he
 
 
 ## Visual hierachy
+Dit onderdeel zette de vormgeving centraal hoe een interface esthetisch waargenomen kan worden.
