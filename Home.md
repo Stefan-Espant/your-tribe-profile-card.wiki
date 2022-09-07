@@ -5,5 +5,5 @@ De derde versie voldoet de criteria volgens de uitleg van dinsdag 6 september en
 Tot slot bevat het document meerdere CSS properties en zijn terug te lezen in het externe CSS stijlblad.
 
 
-## Visual hierachy
-Dit onderdeel zette de vormgeving centraal hoe een interface esthetisch waargenomen kan worden.
+## Visual hierarchy
+Het onderdeel visuele hiërarchie zette de vormgeving centraal hoe een interface esthetisch waargenomen kan worden.
