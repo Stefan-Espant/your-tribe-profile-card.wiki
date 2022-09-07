@@ -5,4 +5,4 @@ De derde versie voldoet de criteria volgens de uitleg van dinsdag 6 september en
 Tot slot bevat het document meerdere CSS properties en zijn terug te lezen in het externe CSS stijlblad.
 
 
-## visual hierachy
+## Visual hierachy
