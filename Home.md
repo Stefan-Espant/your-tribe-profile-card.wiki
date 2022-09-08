@@ -32,13 +32,13 @@ Hieronder volgen een aantal voorbeelden van hiërarchie hoe ik dat heb toegepast
 <img width="320" alt="Schermafbeelding 2022-09-08 om 13 24 06" src="https://user-images.githubusercontent.com/89298385/189110551-c5232a2b-089b-4a65-8f27-16cecd4dfee5.png"><br>
 
 
-<img width="303" alt="Schermafbeelding 2022-09-08 om 13 24 11" src="https://user-images.githubusercontent.com/89298385/189110556-9e6d9c65-af08-4619-8a1e-3683c1400ba6.png">
+<img width="303" alt="Schermafbeelding 2022-09-08 om 13 24 11" src="https://user-images.githubusercontent.com/89298385/189110556-9e6d9c65-af08-4619-8a1e-3683c1400ba6.png"><br>
 
 
-<img width="291" alt="Schermafbeelding 2022-09-08 om 13 24 17" src="https://user-images.githubusercontent.com/89298385/189110561-0feba949-1e1d-4a27-85d7-7962de1f0a15.png">
+<img width="291" alt="Schermafbeelding 2022-09-08 om 13 24 17" src="https://user-images.githubusercontent.com/89298385/189110561-0feba949-1e1d-4a27-85d7-7962de1f0a15.png"><br>
 
 
-<img width="290" alt="Schermafbeelding 2022-09-08 om 13 24 21" src="https://user-images.githubusercontent.com/89298385/189110565-07a2b09a-48dd-477a-8062-84aed8760de1.png">
+<img width="290" alt="Schermafbeelding 2022-09-08 om 13 24 21" src="https://user-images.githubusercontent.com/89298385/189110565-07a2b09a-48dd-477a-8062-84aed8760de1.png"><br>
 
 
 
