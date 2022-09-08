@@ -18,7 +18,7 @@ Deze manieren zijn:
 Hieronder volgen een aantal voorbeelden van hiërarchie hoe ik dat heb toegepast om mijn schetsen.
 
 <img width="324" alt="Schermafbeelding 2022-09-08 om 13 23 42" src="https://user-images.githubusercontent.com/89298385/189110511-b3edb354-c308-4685-bf71-29fa9d5ce04c.png"><br>
-1. Voor deze schets 
+1. Voor deze twee schetsen heb ik gebruik gemaakt van grootte, witruimte en positie. De afbeelding links zegt meer dan duizend woorden en heb ik groot geplaatst. Gevolgd door de titel en twee items over mij daaronder pakt gelijk de aandacht dankzij die flinke witruimte.
 
 <img width="313" alt="Schermafbeelding 2022-09-08 om 13 23 48" src="https://user-images.githubusercontent.com/89298385/189110528-1e8d96f1-52f2-46cb-b36d-691d6a98d2c4.png"><br>
 
