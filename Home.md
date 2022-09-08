@@ -45,7 +45,7 @@ Deze vier schetsen krijgt het beeld de volle aandacht en wordt ondersteund door 
 
 
 <img width="290" alt="Schermafbeelding 2022-09-08 om 13 24 21" src="https://user-images.githubusercontent.com/89298385/189110565-07a2b09a-48dd-477a-8062-84aed8760de1.png"><br>
-Het uiteindelijke resultaat voor de B-versie bevind zich hierboven. De gebruiker kan door de tabs klikken en bij iedere tab een nieuw onderwerp lezen. Wat opvalt is de titel (De langwerpige rechthoek) gevolgd door een subtekst en een paragraaf. Dit allemaal ondersteunt dankzij een afbeelding. Onderaan de pagina bevinden zich 3 social media iconen naar mijn social media kanalen.
+3. Het uiteindelijke resultaat voor de B-versie bevind zich hierboven. De gebruiker kan door de tabs klikken en bij iedere tab een nieuw onderwerp lezen. Wat opvalt is de titel (De langwerpige rechthoek) gevolgd door een subtekst en een paragraaf. Dit allemaal ondersteunt dankzij een afbeelding. Onderaan de pagina bevinden zich 3 social media iconen naar mijn social media kanalen.
 
 
 
