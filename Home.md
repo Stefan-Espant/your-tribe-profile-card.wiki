@@ -4,10 +4,10 @@ De derde versie voldoet de criteria volgens de uitleg van dinsdag 6 september en
 
 Tot slot bevat het document meerdere CSS properties en zijn terug te lezen in het externe CSS stijlblad.
 
+<img width="361" alt="Schermafbeelding 2022-09-08 om 13 11 32" src="https://user-images.githubusercontent.com/89298385/189107901-a071ed1d-9ab8-4a79-82a2-82d7d06f1600.png">
 
 ## Visual hierarchy
 Het onderdeel visuele hiërarchie zette de vormgeving centraal hoe een interface esthetisch waargenomen kan worden. Het ontwerpen van een website kan doormiddel van vier toepassingen voorrang krijgen en zo beter opvallen. 
-<img width="361" alt="Schermafbeelding 2022-09-08 om 13 11 32" src="https://user-images.githubusercontent.com/89298385/189107901-a071ed1d-9ab8-4a79-82a2-82d7d06f1600.png">
 
 Deze manieren zijn:
 * Grootte
