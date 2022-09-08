@@ -30,7 +30,7 @@ Hieronder volgen een aantal voorbeelden van hiërarchie hoe ik dat heb toegepast
 <img width="296" alt="Schermafbeelding 2022-09-08 om 13 23 54" src="https://user-images.githubusercontent.com/89298385/189110534-8c5ff699-2282-4451-8adf-32b11fbf4a24.png">
 
 
-<img width="321" alt="Schermafbeelding 2022-09-08 om 13 24 00" src="https://user-images.githubusercontent.com/89298385/189110543-9a196417-f0f9-4261-9d8b-8149faaf85e6.png"><br>
+<img width="321" alt="Schermafbeelding 2022-09-08 om 13 24 00" src="https://user-images.githubusercontent.com/89298385/189110543-9a196417-f0f9-4261-9d8b-8149faaf85e6.png">
 
 
 <img width="320" alt="Schermafbeelding 2022-09-08 om 13 24 06" src="https://user-images.githubusercontent.com/89298385/189110551-c5232a2b-089b-4a65-8f27-16cecd4dfee5.png">
