@@ -14,3 +14,6 @@ Deze manieren zijn:
 * Kleuren en contrast
 * Witruimte 
 * Positie
+
+Hieronder volgen een aantal voorbeelden van hiërarchie hoe ik dat heb toegepast om mijn schetsen.
+
