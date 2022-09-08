@@ -17,19 +17,19 @@ Deze manieren zijn:
 
 Hieronder volgen een aantal voorbeelden van hiërarchie hoe ik dat heb toegepast om mijn schetsen.
 
-<img width="324" alt="Schermafbeelding 2022-09-08 om 13 23 42" src="https://user-images.githubusercontent.com/89298385/189110511-b3edb354-c308-4685-bf71-29fa9d5ce04c.png">
-<br>1. Voor deze s
+<img width="324" alt="Schermafbeelding 2022-09-08 om 13 23 42" src="https://user-images.githubusercontent.com/89298385/189110511-b3edb354-c308-4685-bf71-29fa9d5ce04c.png"><br>
+1. Voor deze s
 
-<img width="313" alt="Schermafbeelding 2022-09-08 om 13 23 48" src="https://user-images.githubusercontent.com/89298385/189110528-1e8d96f1-52f2-46cb-b36d-691d6a98d2c4.png">
-
-
-<img width="296" alt="Schermafbeelding 2022-09-08 om 13 23 54" src="https://user-images.githubusercontent.com/89298385/189110534-8c5ff699-2282-4451-8adf-32b11fbf4a24.png">
+<img width="313" alt="Schermafbeelding 2022-09-08 om 13 23 48" src="https://user-images.githubusercontent.com/89298385/189110528-1e8d96f1-52f2-46cb-b36d-691d6a98d2c4.png"><br>
 
 
-<img width="321" alt="Schermafbeelding 2022-09-08 om 13 24 00" src="https://user-images.githubusercontent.com/89298385/189110543-9a196417-f0f9-4261-9d8b-8149faaf85e6.png">
+<img width="296" alt="Schermafbeelding 2022-09-08 om 13 23 54" src="https://user-images.githubusercontent.com/89298385/189110534-8c5ff699-2282-4451-8adf-32b11fbf4a24.png"><br>
 
 
-<img width="320" alt="Schermafbeelding 2022-09-08 om 13 24 06" src="https://user-images.githubusercontent.com/89298385/189110551-c5232a2b-089b-4a65-8f27-16cecd4dfee5.png">
+<img width="321" alt="Schermafbeelding 2022-09-08 om 13 24 00" src="https://user-images.githubusercontent.com/89298385/189110543-9a196417-f0f9-4261-9d8b-8149faaf85e6.png"><br>
+
+
+<img width="320" alt="Schermafbeelding 2022-09-08 om 13 24 06" src="https://user-images.githubusercontent.com/89298385/189110551-c5232a2b-089b-4a65-8f27-16cecd4dfee5.png"><br>
 
 
 <img width="303" alt="Schermafbeelding 2022-09-08 om 13 24 11" src="https://user-images.githubusercontent.com/89298385/189110556-9e6d9c65-af08-4619-8a1e-3683c1400ba6.png">
