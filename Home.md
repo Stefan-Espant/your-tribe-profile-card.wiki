@@ -6,6 +6,10 @@ Tot slot bevat het document meerdere CSS properties en zijn terug te lezen in he
 
 <img width="361" alt="Schermafbeelding 2022-09-08 om 13 11 32" src="https://user-images.githubusercontent.com/89298385/189107901-a071ed1d-9ab8-4a79-82a2-82d7d06f1600.png">
 
+<img width="323" alt="Schermafbeelding 2022-09-08 om 14 28 26" src="https://user-images.githubusercontent.com/89298385/189121836-0c9de97a-e41e-4bc9-90fa-5fb832751b1d.png">
+
+
+
 ## Visual hierarchy
 Het onderdeel visuele hiërarchie zette de vormgeving centraal hoe een interface esthetisch waargenomen kan worden. Het ontwerpen van een website kan doormiddel van vier toepassingen voorrang krijgen en zo beter opvallen. 
 
