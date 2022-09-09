@@ -63,7 +63,7 @@ Hierboven staat een voorvertoning van het resultaat.
 
 **S1W1 · CSS Basics**<br>
 De term "Breakdownschets" hoorde ik sinds deze sessie voor het eerst en wist ik vrij eenvoudig toe te passen op deze task.
-Vanwege het feit dat ik op mijn vorige opleidingen Allround DTP'er en Mediavormgever had gewerkt met HTML en CSS, was deze task vrijwel kinderspel voor mij. Zo waren de deeltasks als het maken van CSS classes zeer eenvoudig, maar het maken van pseudo-elementen niet zo zeer moeilijk maar wel nieuw
+Vanwege het feit dat ik op mijn vorige opleidingen Allround DTP'er en Mediavormgever had gewerkt met HTML en CSS, was deze task vrijwel kinderspel voor mij. Zo waren de deeltasks als het maken van CSS classes zeer eenvoudig, maar het maken van pseudo-elementen niet zo zeer moeilijk maar wel nieuw.
 
 **S1W1 · Visual hierarchy**<br>
 Zoals ik bij CSS basics vertelde over het toepassen van CSS was de task Visual hierarchy een eenvoudig onderwerp. Beide te danken aan Mediavormgever waar visuals volop de focus hadden. 
