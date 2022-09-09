@@ -69,4 +69,4 @@ Zoals ik bij CSS basics vertelde over het toepassen van CSS was de task Visual h
 
 ## W2 · Responsive Design (RWD)
 
-## W2 · 
+## W2 · Experience
