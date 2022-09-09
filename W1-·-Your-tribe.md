@@ -10,6 +10,9 @@ Tot slot bevat het document meerdere CSS properties en zijn terug te lezen in he
 
 <img width="323" alt="Schermafbeelding 2022-09-08 om 14 28 26" src="https://user-images.githubusercontent.com/89298385/189121836-0c9de97a-e41e-4bc9-90fa-5fb832751b1d.png">
 
+<img width="1488" alt="Schermafbeelding 2022-09-09 om 12 30 15" src="https://user-images.githubusercontent.com/89298385/189330390-98e2cb46-6efd-4048-8cb0-ef9e162196d1.png">
+
+
 
 
 
