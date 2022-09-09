@@ -1,4 +1,3 @@
-# Week 1 <br>
 > 9 september 2022 <br>
 
 ## W1 · CSS basics
