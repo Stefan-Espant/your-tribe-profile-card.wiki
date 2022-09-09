@@ -1,4 +1,4 @@
-## CSS basics
+## W1 - CSS basics
 
 De derde versie voldoet de criteria volgens de uitleg van dinsdag 6 september en bevat de genoemde pseudo elementen en de CSS properties. De elementen zijn in de Heading 2 en de paragraaf verwerkt en zorgen voor een kapitaal bij het eerste woord.
 
@@ -10,7 +10,7 @@ Tot slot bevat het document meerdere CSS properties en zijn terug te lezen in he
 
 
 
-## Visual hierarchy
+## W1 - Visual hierarchy
 Het onderdeel visuele hiërarchie zette de vormgeving centraal hoe een interface esthetisch waargenomen kan worden. Het ontwerpen van een website kan doormiddel van vier toepassingen voorrang krijgen en zo beter opvallen. 
 
 Deze manieren zijn:
@@ -48,4 +48,6 @@ Voor dit ontwerp heb ik een container gecentreerd met afbeeldingen links als een
 3. Het uiteindelijke resultaat voor de B-versie bevind zich hierboven. De gebruiker kan door de tabs klikken en bij iedere tab een nieuw onderwerp lezen. Wat opvalt is de titel (De langwerpige rechthoek) gevolgd door een subtekst en een paragraaf. Dit allemaal ondersteunt dankzij een afbeelding. Onderaan de pagina bevinden zich 3 social media iconen naar mijn social media kanalen.
 
 
+
+## W1 - Feedback
 
