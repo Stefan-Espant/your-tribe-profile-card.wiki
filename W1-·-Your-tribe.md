@@ -56,7 +56,7 @@ Hieronder volgen een aantal voorbeelden van hiërarchie hoe ik dat heb toegepast
 * Het uiteindelijke resultaat voor de B-versie bevind zich hierboven. De gebruiker kan door de tabs klikken en bij iedere tab een nieuw onderwerp lezen. Wat opvalt is de titel (De langwerpige rechthoek) gevolgd door een subtekst en een paragraaf. Dit allemaal ondersteunt dankzij een afbeelding. Onderaan de pagina bevinden zich 3 social media iconen naar mijn social media kanalen.
 
 <img width="1492" alt="Schermafbeelding 2022-09-09 om 10 53 29" src="https://user-images.githubusercontent.com/89298385/189330633-daa11131-885a-494d-97ea-9df93956cd00.png">
-> Hierboven staat een voorvertoning van het resultaat.
+Hierboven staat een voorvertoning van het resultaat.
 
 
 ## W1 · Experience
