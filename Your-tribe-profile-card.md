@@ -1,6 +1,6 @@
 > 9 september 2022 <br>
 
-## W1 · CSS basics
+## W1 · CSS basics 1.0
 
 De derde versie voldoet de criteria volgens de uitleg van dinsdag 6 september en bevat de genoemde pseudo elementen en de CSS properties. De elementen zijn in de Heading 2 en de paragraaf verwerkt en zorgen voor een kapitaal bij het eerste woord.
 
@@ -63,3 +63,6 @@ Vanwege het feit dat ik op mijn vorige opleidingen Allround DTP'er en Mediavormg
 **W1 · Visual hierarchy**<br>
 Zoals ik bij CSS basics vertelde over het toepassen van CSS was de task Visual hierarchy een eenvoudig onderwerp. Beide te danken aan Mediavormgever waar visuals volop de focus hadden. 
 
+## W2 · Ideegeneratie
+
+## W2 · CSS Basics 2.0
