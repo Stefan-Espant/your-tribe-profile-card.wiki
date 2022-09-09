@@ -62,11 +62,3 @@ Vanwege het feit dat ik op mijn vorige opleidingen Allround DTP'er en Mediavormg
 
 **W1 · Visual hierarchy**<br>
 Zoals ik bij CSS basics vertelde over het toepassen van CSS was de task Visual hierarchy een eenvoudig onderwerp. Beide te danken aan Mediavormgever waar visuals volop de focus hadden. 
-
-## W2 · Ideegeneratie
-
-## W2 · CSS Basics 2.0
-
-## W2 · Responsive Design (RWD)
-
-## W2 · Experience
