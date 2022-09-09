@@ -66,3 +66,7 @@ Zoals ik bij CSS basics vertelde over het toepassen van CSS was de task Visual h
 ## W2 · Ideegeneratie
 
 ## W2 · CSS Basics 2.0
+
+## W2 · Responsive Design (RWD)
+
+## W2 · 
