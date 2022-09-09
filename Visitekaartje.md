@@ -1,4 +1,4 @@
-# W1 - 9 september 2022
+# W1 · 9 september 2022
 
 
 ## W1 · CSS basics
