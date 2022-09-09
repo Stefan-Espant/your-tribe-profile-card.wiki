@@ -41,7 +41,7 @@ Deze vier schetsen krijgt het beeld de volle aandacht en wordt ondersteund door 
 <img width="303" alt="Schermafbeelding 2022-09-08 om 13 24 11" src="https://user-images.githubusercontent.com/89298385/189110556-9e6d9c65-af08-4619-8a1e-3683c1400ba6.png">
 
 
-<img width="291" alt="Schermafbeelding 2022-09-08 om 13 24 17" src="https://user-images.githubusercontent.com/89298385/189110561-0feba949-1e1d-4a27-85d7-7962de1f0a15.png">
+<img width="291" alt="Schermafbeelding 2022-09-08 om 13 24 17" src="https://user-images.githubusercontent.com/89298385/189110561-0feba949-1e1d-4a27-85d7-7962de1f0a15.png"><br>
 Voor dit ontwerp heb ik een container gecentreerd met afbeeldingen links als een gallerij en rechts een vak met paragraaf tekst. Voor de gallerij is de bovenste afbeelding groot en evengroot zijn als twee kleinere foto's onder. Zo valt de belangrijkste en bovenste afbeelding meer op.
 
 <img width="290" alt="Schermafbeelding 2022-09-08 om 13 24 21" src="https://user-images.githubusercontent.com/89298385/189110565-07a2b09a-48dd-477a-8062-84aed8760de1.png"><br>
