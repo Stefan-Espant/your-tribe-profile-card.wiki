@@ -1,6 +1,6 @@
 > 9 september 2022 <br>
 
-## W1 · CSS basics 1.0
+## S1W1 · CSS basics 1.0
 
 De derde versie voldoet de criteria volgens de uitleg van dinsdag 6 september en bevat de genoemde pseudo elementen en de CSS properties. De elementen zijn in de Heading 2 en de paragraaf verwerkt en zorgen voor een kapitaal bij het eerste woord.
 
@@ -17,7 +17,7 @@ Tot slot bevat het document meerdere CSS properties en zijn terug te lezen in he
 
 
 
-## W1 · Visual hierarchy
+## S1W1 · Visual hierarchy
 Het onderdeel visuele hiërarchie zette de vormgeving centraal hoe een interface esthetisch waargenomen kan worden. Het ontwerpen van een website kan doormiddel van vier toepassingen voorrang krijgen en zo beter opvallen. 
 
 Deze manieren zijn:
@@ -59,11 +59,11 @@ Hieronder volgen een aantal voorbeelden van hiërarchie hoe ik dat heb toegepast
 Hierboven staat een voorvertoning van het resultaat.
 
 
-## W1 · Experience
+## S1W1 · Experience
 
-**W1 · CSS Basics**<br>
+**S1W1 · CSS Basics**<br>
 De term "Breakdownschets" hoorde ik sinds deze sessie voor het eerst en wist ik vrij eenvoudig toe te passen op deze task.
 Vanwege het feit dat ik op mijn vorige opleidingen Allround DTP'er en Mediavormgever had gewerkt met HTML en CSS, was deze task vrijwel kinderspel voor mij. Zo waren de deeltasks als het maken van CSS classes zeer eenvoudig, maar het maken van pseudo-elementen niet zo zeer moeilijk maar wel nieuw
 
-**W1 · Visual hierarchy**<br>
+**S1W1 · Visual hierarchy**<br>
 Zoals ik bij CSS basics vertelde over het toepassen van CSS was de task Visual hierarchy een eenvoudig onderwerp. Beide te danken aan Mediavormgever waar visuals volop de focus hadden. 
