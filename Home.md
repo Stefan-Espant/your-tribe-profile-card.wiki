@@ -38,7 +38,8 @@ Deze vier schetsen krijgt het beeld de volle aandacht en wordt ondersteund door 
 <img width="320" alt="Schermafbeelding 2022-09-08 om 13 24 06" src="https://user-images.githubusercontent.com/89298385/189110551-c5232a2b-089b-4a65-8f27-16cecd4dfee5.png">
 
 
-<img width="303" alt="Schermafbeelding 2022-09-08 om 13 24 11" src="https://user-images.githubusercontent.com/89298385/189110556-9e6d9c65-af08-4619-8a1e-3683c1400ba6.png">
+<img width="303" alt="Schermafbeelding 2022-09-08 om 13 24 11" src="https://user-images.githubusercontent.com/89298385/189110556-9e6d9c65-af08-4619-8a1e-3683c1400ba6.png"><br>
+Deze drie schetsen zijn tot zover de meest out-of-the-box concepten. 
 
 
 <img width="291" alt="Schermafbeelding 2022-09-08 om 13 24 17" src="https://user-images.githubusercontent.com/89298385/189110561-0feba949-1e1d-4a27-85d7-7962de1f0a15.png"><br>
