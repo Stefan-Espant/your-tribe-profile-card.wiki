@@ -1,7 +1,11 @@
 > 12 september 2022
 
 ## S1W2 · Ideegeneratie
-Afgelopen maandag trapte we af met een college over samenwerken dankzij Team Canvas, een model ingedeeld in 8 kwadranten om zo efficiënten doelgericht tot een resultaat te komen. Het doel wat uiteindelijk is een overzichtspagina voor de Squad waar de gebruiker alle visitekaartjes kan vinden van de studenten uit de Squad. Vervolgens gingen over in het volgende item: Ideegeneratie. Na dat onze Squad was opgedeeld in een aantal Teams, vulden we onze doelen, waarden in het Team Canvas. Zowel indiviueel als in groepsverband. Tevens verzamelde we met onze Squad divers materiaal aan onderzoek, in een nieuwe digitale omgeving genaamd Miro. Daarna kregen wij 15 minuten om verschillende schetsen te creëren en deze in de gemaakte Teams te delen, om vervolgens de beste uit te zoeken. Of eventueel te combineren. De dag sloten we af met het opstellen van een planning, het invullen van ons Team Canvas in Miro en tot slot kennis te maken met Github Projects, een alternatief van Trello waarin wij een planning konden opmaken en zo de voortgang kunnen monitoren.
+Afgelopen maandag trapte we af met een college over samenwerken dankzij Team Canvas, een model ingedeeld in 8 kwadranten om zo efficiënten doelgericht tot een resultaat te komen. Het doel wat uiteindelijk is een overzichtspagina voor de Squad waar de gebruiker alle visitekaartjes kan vinden van de studenten uit de Squad. Vervolgens gingen over in het volgende item: Ideegeneratie. Na dat onze Squad was opgedeeld in een aantal Teams, vulden we onze doelen, waarden in het Team Canvas. Zowel indiviueel als in groepsverband. Tevens verzamelde we met onze Squad divers materiaal aan onderzoek, in een nieuwe digitale omgeving genaamd Miro. Daarna kregen wij 15 minuten om verschillende schetsen te creëren en deze in de gemaakte Teams te delen, om vervolgens de beste uit te zoeken. Of eventueel te combineren. 
+<br>
+De dag sloten we af met het opstellen van een planning, het invullen van ons Team Canvas in Miro en tot slot kennis te maken met Github Projects, een alternatief van Trello waarin wij een planning konden opmaken en zo de voortgang kunnen monitoren.
+<br>
+Ook woonden we een conferentie bij van Manuel Matuzovic, een Oostenrijkse Front-end developer, die ons liet kennismaken met de toegankelijkheid voor bezoekers met beperkingen, hoe zij het web kunnen gebruiken op alternatieve ergonomische wijze.  
 
 ## S1W2 · CSS Basics 2.0
 
