@@ -1,6 +1,5 @@
-> 9 september 2022 <br>
-
 ## S1W1 · CSS basics 1.0
+> 6 september 2022 <br>
 
 De derde versie voldoet de criteria volgens de uitleg van dinsdag 6 september en bevat de genoemde pseudo elementen en de CSS properties. De elementen zijn in de Heading 2 en de paragraaf verwerkt en zorgen voor een kapitaal bij het eerste woord.
 
@@ -35,6 +34,7 @@ De term in het magenta is de selector. In het blauw staat de property en in het 
 
 
 ## S1W1 · Visual hierarchy
+> 7 september 2022 <br>
 Het onderdeel visuele hiërarchie zette de vormgeving centraal hoe een interface esthetisch waargenomen kan worden. Het ontwerpen van een website kan doormiddel van vier toepassingen voorrang krijgen en zo beter opvallen. 
 
 Deze manieren zijn:
