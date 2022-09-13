@@ -12,6 +12,8 @@ Ook woonden we een conferentie bij van Manuel Matuzovic, een Oostenrijkse Front-
 
 > 13 september 2022<br>
 
+Vandaag tijdens de eerste Differentiatie dag van de week kregen we het tweede deel over CSS uitgelegd. 
+
 ## S1W2 · Responsive Webdesign (RWD)
 
 > 14 september 2022<br>
