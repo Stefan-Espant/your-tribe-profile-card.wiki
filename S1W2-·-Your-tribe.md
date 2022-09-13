@@ -6,13 +6,14 @@ Afgelopen maandag trapte we af met een college over samenwerken dankzij Team Can
 <br><br>
 De dag sloten we af met het opstellen van een planning, het invullen van ons Team Canvas in Miro en tot slot kennis te maken met Github Projects, een alternatief van Trello waarin wij een planning konden opmaken en zo de voortgang kunnen monitoren.
 <br><br>
-Ook woonden we een conferentie bij van Manuel Matuzovic, een Oostenrijkse Front-end developer, die ons liet kennismaken met de toegankelijkheid voor bezoekers met beperkingen, hoe zij het web kunnen gebruiken op alternatieve ergonomische wijze.  
+Ook woonden we een conferentie bij van Manuel Matuzovic, een Oostenrijkse Frontend developer, die ons liet kennismaken met de toegankelijkheid voor bezoekers met beperkingen, hoe zij het web kunnen gebruiken op alternatieve ergonomische wijze.  
 
 ## S1W2 · CSS Basics 2.0
 
 > 13 september 2022<br>
 
 Vandaag tijdens de eerste Differentiatie dag van de week kregen we het tweede deel over CSS uitgelegd. 
+Omdat CSS staat voor Cascading Style Sheets werd de aandacht vooral gelegd op de term Cascade / waterval. Binnen CSS werkt het exact het zelfde als een waterval wie en wat voorrang heeft. Dit was voor mij erg verhelderend. Zeker het feit welk item de meeste invloed heeft op je code. Ons werd geadviseerd veel met classes te werken (.) en wanneer belangrijker een uitzondering te maken en bij bepaalde elementen een id (#) te geven. Zelf maak ik altijd gebruik van classes omdat deze een universele functie hebben en op meerdere elementen toepasbaar is. 
 
 ## S1W2 · Responsive Webdesign (RWD)
 
