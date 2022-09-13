@@ -35,6 +35,7 @@ De term in het magenta is de selector. In het blauw staat de property en in het 
 
 ## S1W1 · Visual hierarchy
 > 7 september 2022 <br>
+
 Het onderdeel visuele hiërarchie zette de vormgeving centraal hoe een interface esthetisch waargenomen kan worden. Het ontwerpen van een website kan doormiddel van vier toepassingen voorrang krijgen en zo beter opvallen. 
 
 Deze manieren zijn:
