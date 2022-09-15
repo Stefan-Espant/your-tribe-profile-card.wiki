@@ -20,13 +20,7 @@ Omdat CSS staat voor Cascading Style Sheets werd de aandacht vooral gelegd op de
 > 14 september 2022<br>
 
 Afgelopen woensdag werd onze tribe geïntroduceerd met de wondere wereld van het Responsive webdesign, oftewel RWD. Ons werd vertelt dat iedere gebruiker het web op een andere manier en ander apparaat gebruikt. Dat kan een mobiel, tablet of iPad en eventueel een laptop of een gigantische desktop. Om hierin voorrang aan te geven, is het verstandig om eerst voor mobiele telefoons de website te ontwikkelen. Mobile-first is de term waar vaak over gesproken word. 
-
-![IMG_4168](https://user-images.githubusercontent.com/89298385/190475005-9d7256f5-3d11-4c49-a794-c333fbd5d6f4.PNG)
-
-![Schermafbeelding 2022-09-15 om 19 47 18](https://user-images.githubusercontent.com/89298385/190475018-56201eeb-82a7-45fc-ab1a-819dc78e2127.png)
-
-![Schermafbeelding 2022-09-15 om 19 48 13](https://user-images.githubusercontent.com/89298385/190475030-fc7ec0f4-a03d-4aae-859c-f6fddcbf3895.png)
-
+![IMG_4168](https://user-images.githubusercontent.com/89298385/190475694-d0cbe548-3512-44a4-92cc-a01e13a49433.PNG)
 
 
 
