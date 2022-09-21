@@ -1,1 +1,13 @@
-Welcome to the your-tribe-profile-card wiki!
+## Analyseren
+
+
+## Ontwerpen
+
+
+## Coderen
+
+
+## Integreren
+
+
+## Testen
