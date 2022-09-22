@@ -32,13 +32,17 @@ Tijdens het analyseren onderzocht ik wie ik was en wat mij maakt tot wie ik ben.
 <img width="290" alt="Schermafbeelding 2022-09-08 om 13 24 21" src="https://user-images.githubusercontent.com/89298385/189110565-07a2b09a-48dd-477a-8062-84aed8760de1.png"><br>
 * Het uiteindelijke resultaat voor de B-versie bevind zich hierboven. De gebruiker kan door de tabs klikken en bij iedere tab een nieuw onderwerp lezen. Wat opvalt is de titel (De langwerpige rechthoek) gevolgd door een subtekst en een paragraaf. Dit allemaal ondersteunt dankzij een afbeelding. Onderaan de pagina bevinden zich 3 social media iconen naar mijn social media kanalen.
 
-<img width="1492" alt="Schermafbeelding 2022-09-09 om 10 53 29" src="https://user-images.githubusercontent.com/89298385/189330633-daa11131-885a-494d-97ea-9df93956cd00.png">
-Hierboven staat een voorvertoning van het resultaat.
-
 ## Coderen
-
+Voor de schaalbaarheid, heb ik meerdere bestanden aangemaakt met media query's waarin ik 
 
 ## Integreren
 
 
 ## Testen
+<img width="915" alt="Schermafbeelding 2022-09-22 om 16 14 16" src="https://user-images.githubusercontent.com/89298385/191770888-8b048c5f-80ac-4ba7-abc4-d9998a365e6a.png">
+Zoals hierboven staat aangegeven was het de wens van de gebruiker in issues of de website nog meer responsive zou kunnen worden. Deze feedback heb ik meegenomen in mijn proces en ben ik terug naar de ontwikkelingsfase gegaan om de sections responsive te krijgen. 
+Ook heb ik met behulp van Google Pagespeed Insights mijn website getest op snelheid en zie hieronder het resultaat.
+<img width="816" alt="Schermafbeelding 2022-09-22 om 16 18 36" src="https://user-images.githubusercontent.com/89298385/191772783-1e8d6570-221c-4ef2-bd36-7cf56e5f42b1.png">
+
+<img width="912" alt="Schermafbeelding 2022-09-22 om 16 18 23" src="https://user-images.githubusercontent.com/89298385/191772770-9c653193-02bc-4c36-a71d-b7263d7b00ac.png">
+
