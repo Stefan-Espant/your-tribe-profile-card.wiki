@@ -36,6 +36,10 @@ Tijdens het analyseren onderzocht ik wie ik was en wat mij maakt tot wie ik ben.
 Voor de schaalbaarheid, heb ik meerdere bestanden aangemaakt met media query's waarin ik diverse settings heb ingesteld om zo aan de eisen van de gebruiker te voldoen.  
 
 ## Integreren
+Het uploaden van mijn sitemap ging zeer eenvoudig. Met behulp van Github Desktop wist ik iedere aanpassing gemakkelijk te pushen en te pullen. Via Actions in de browser kon ik het uploadproces goed volgen en wist ik wanneer deploy gereed was, mijn laatste versie gegarandeert live stond.
+![Schermafbeelding 2022-09-22 om 22 21 29](https://user-images.githubusercontent.com/89298385/191843889-4a6cd267-b293-4831-a272-72f286f6abd4.png)
+
+
 
 
 ## Testen
