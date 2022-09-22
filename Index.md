@@ -33,7 +33,7 @@ Tijdens het analyseren onderzocht ik wie ik was en wat mij maakt tot wie ik ben.
 * Het uiteindelijke resultaat voor de B-versie bevind zich hierboven. De gebruiker kan door de tabs klikken en bij iedere tab een nieuw onderwerp lezen. Wat opvalt is de titel (De langwerpige rechthoek) gevolgd door een subtekst en een paragraaf. Dit allemaal ondersteunt dankzij een afbeelding. Onderaan de pagina bevinden zich 3 social media iconen naar mijn social media kanalen.
 
 ## Coderen
-Voor de schaalbaarheid, heb ik meerdere bestanden aangemaakt met media query's waarin ik 
+Voor de schaalbaarheid, heb ik meerdere bestanden aangemaakt met media query's waarin ik diverse settings heb ingesteld om zo aan de eisen van de gebruiker te voldoen.  
 
 ## Integreren
 
